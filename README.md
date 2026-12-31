@@ -6,7 +6,7 @@ A clean Flutter UI for a travel app with two screens: **Home (Explore)** and **M
 
 | Home | My Trips |
 | :---: | :---: |
-| <img src="screenshots/home.png" width="300" alt="Home screen"> | <img src="screenshots/my_trips.png" width="300" alt="My Trips screen"> |
+| <img src="screenshots/home.jpg" width="300" alt="Home screen"> | <img src="screenshots/my_trips.jpg" width="300" alt="My Trips screen"> |
 
 ## Features
 
